@@ -1,0 +1,101 @@
+doctor_id,first_name,last_name,specialization,phone_number,years_experience,hospital_branch,email
+1,Joe,Moore,Endocrinology,(706) 766-6582,8,Metro Health Center,joe.moore82@hospitalnet.com
+2,Teresa,Stewart,Oncology,(239) 309-1899,20,Westside Clinic,teresastewart34@hospitalnet.com
+3,Debra,Evans,Neurology,(743) 572-2230,32,South Health Institute,debraevans39@medstaff.org
+4,Justin,Adams,Orthopedics,(928) 295-3251,34,Metro Health Center,justinadams13@medstaff.org
+5,Jonathan,Nelson,Dermatology,(326) 387-4478,6,East Campus Hospital,jonathan.nelson36@medstaff.org
+6,Sara,Jenkins,Oncology,(302) 613-1667,20,Riverside Hospital,sara.jenkins85@docportal.net
+7,Paul,Rodriguez,Neurology,(802) 204-2750,31,Downtown Medical Center,paul_rodriguez47@medstaff.org
+8,Michelle,Kelly,Psychiatry,(453) 283-6473,11,Westside Clinic,michellekelly@medstaff.org
+9,Sharon,Taylor,Orthopedics,(955) 898-9350,16,Riverside Hospital,sharon.taylor88@hospitalnet.com
+10,Sara,Walker,Cardiology,(640) 416-7364,13,Uptown Medical,sara_walker@clinicmail.org
+11,Madison,Torres,Oncology,(455) 831-3042,27,South Health Institute,madisontorres78@medstaff.org
+12,Henry,Kelly,Pediatrics,(964) 459-3100,12,Metro Health Center,henry.kelly@hospitalnet.com
+13,Jacob,Young,Internal Medicine,(247) 948-2182,26,Westside Clinic,jacob.young@medstaff.org
+14,Mark,Hughes,Cardiology,(623) 309-6592,14,Lakeside Clinic,mark.hughes@docportal.net
+15,Joyce,Carter,Emergency Medicine,(731) 896-5506,29,East Campus Hospital,joycecarter@clinicmail.org
+16,Deborah,Perry,Ophthalmology,(878) 448-9026,32,South Health Institute,deborah_perry7@medstaff.org
+17,Joan,Lee,Cardiology,(261) 966-8516,34,South Health Institute,joan.lee@docportal.net
+18,Justin,Scott,Orthopedics,(636) 987-1225,31,Uptown Medical,justin.scott76@docportal.net
+19,Beverly,Lewis,Endocrinology,(405) 904-5515,31,Riverside Hospital,beverly_lewis21@hospitalnet.com
+20,Kimberly,Williams,Surgery,(440) 860-8961,25,East Campus Hospital,kimberlywilliams@medstaff.org
+21,Catherine,Howard,Oncology,(906) 301-5453,34,South Health Institute,catherinehoward@medstaff.org
+22,Gary,Torres,Oncology,(450) 975-9682,12,Lakeside Clinic,garytorres@medstaff.org
+23,Natalie,Gray,Gastroenterology,(781) 549-1023,31,East Campus Hospital,natalie.gray14@clinicmail.org
+24,Sofia,Wright,Radiology,(404) 843-7585,23,North Wing Hospital,sofia_wright@hospitalnet.com
+25,Elizabeth,Baker,Dermatology,(682) 977-4951,35,Central Medical Hub,elizabeth_baker30@medstaff.org
+26,Anthony,James,Urology,(340) 436-7729,3,East Campus Hospital,anthony_james@medstaff.org
+27,Kimberly,Lewis,Internal Medicine,(419) 423-7076,7,Downtown Medical Center,kimberly_lewis2@medstaff.org
+28,Beverly,Kelly,Urology,(660) 414-2531,22,East Campus Hospital,beverlykelly@docportal.net
+29,David,Bell,Internal Medicine,(483) 754-3736,1,Lakeside Clinic,david.bell53@medstaff.org
+30,Gerald,Brooks,Pediatrics,(789) 484-1001,28,Central Medical Hub,gerald_brooks97@hospitalnet.com
+31,Matthew,Barnes,Radiology,(221) 883-5509,13,Westside Clinic,matthew.barnes@hospitalnet.com
+32,Jason,Sanchez,Orthopedics,(502) 671-2003,29,East Campus Hospital,jasonsanchez@medstaff.org
+33,Jack,Barnes,Surgery,(979) 506-8074,10,North Wing Hospital,jack.barnes61@medstaff.org
+34,Dennis,Jones,Psychiatry,(379) 900-7887,7,North Wing Hospital,dennis.jones@hospitalnet.com
+35,Margaret,Morris,Pediatrics,(916) 370-5360,34,Uptown Medical,margaretmorris68@clinicmail.org
+36,Jordan,Torres,Emergency Medicine,(780) 420-8357,28,Westside Clinic,jordantorres57@docportal.net
+37,Julia,Ramirez,Urology,(951) 990-1328,13,Riverside Hospital,julia_ramirez49@medstaff.org
+38,Randy,Taylor,Urology,(255) 435-9741,8,Uptown Medical,randy_taylor@medstaff.org
+39,Christian,Robinson,Surgery,(329) 446-1831,33,Metro Health Center,christianrobinson@medstaff.org
+40,Gloria,Torres,Neurology,(465) 467-6440,9,Westside Clinic,gloria.torres55@hospitalnet.com
+41,Ryan,Hughes,Emergency Medicine,(291) 730-3421,29,North Wing Hospital,ryan_hughes@docportal.net
+42,Carol,Long,Oncology,(545) 230-1542,1,Downtown Medical Center,carollong@medstaff.org
+43,Raymond,Perez,Surgery,(960) 852-2328,6,East Campus Hospital,raymond_perez13@docportal.net
+44,Willie,Price,Cardiology,(936) 353-6789,21,Riverside Hospital,willieprice15@docportal.net
+45,Michelle,Hernandez,Psychiatry,(351) 814-9847,31,South Health Institute,michelle_hernandez@hospitalnet.com
+46,Justin,Richardson,Radiology,(243) 521-7216,31,Downtown Medical Center,justinrichardson56@medstaff.org
+47,Jordan,Miller,Cardiology,(877) 467-5024,25,Central Medical Hub,jordanmiller@docportal.net
+48,Gloria,Martin,Gastroenterology,(586) 776-3014,16,Riverside Hospital,gloria.martin@docportal.net
+49,Megan,Miller,Dermatology,(517) 374-7149,3,Uptown Medical,meganmiller6@medstaff.org
+50,Rebecca,Walker,Gastroenterology,(816) 828-8537,23,Downtown Medical Center,rebeccawalker@hospitalnet.com
+51,Joseph,Wright,Surgery,(248) 325-7417,17,Uptown Medical,joseph.wright@docportal.net
+52,Beverly,Thompson,Psychiatry,(685) 710-5079,34,East Campus Hospital,beverly_thompson@medstaff.org
+53,Anna,Young,Orthopedics,(889) 267-3318,26,Metro Health Center,annayoung@docportal.net
+54,Nicole,Lee,Cardiology,(448) 629-3138,24,Uptown Medical,nicole_lee@docportal.net
+55,Lisa,Morgan,Ophthalmology,(241) 599-5777,25,Westside Clinic,lisa_morgan97@docportal.net
+56,Timothy,Phillips,Surgery,(434) 938-7046,22,Uptown Medical,timothyphillips24@hospitalnet.com
+57,Wayne,Hernandez,Endocrinology,(586) 515-7736,18,South Health Institute,waynehernandez@hospitalnet.com
+58,Dennis,Walker,Psychiatry,(914) 712-9499,12,South Health Institute,dennis_walker@clinicmail.org
+59,Roy,Patterson,Dermatology,(238) 496-1942,19,East Campus Hospital,roy.patterson@docportal.net
+60,Terry,Allen,Radiology,(522) 925-3001,26,East Campus Hospital,terry.allen@medstaff.org
+61,Gloria,Morgan,Internal Medicine,(326) 757-1791,13,East Campus Hospital,gloriamorgan@clinicmail.org
+62,Paul,Phillips,Emergency Medicine,(530) 431-1642,27,Downtown Medical Center,paulphillips@clinicmail.org
+63,Heather,Gonzalez,Endocrinology,(712) 616-9592,1,Downtown Medical Center,heather.gonzalez@medstaff.org
+64,Gregory,Collins,Neurology,(762) 330-9583,1,East Campus Hospital,gregorycollins49@clinicmail.org
+65,Shirley,Torres,Ophthalmology,(810) 322-7807,1,Metro Health Center,shirleytorres28@docportal.net
+66,Kimberly,Davis,Neurology,(518) 818-2161,8,Uptown Medical,kimberlydavis99@medstaff.org
+67,Laura,Robinson,Gastroenterology,(742) 688-6618,2,Metro Health Center,laura.robinson97@hospitalnet.com
+68,Kevin,Ramirez,Radiology,(816) 717-3422,5,East Campus Hospital,kevin_ramirez36@docportal.net
+69,Karen,Lopez,Oncology,(237) 912-5816,9,Uptown Medical,karenlopez@docportal.net
+70,Frank,Walker,Endocrinology,(604) 638-8133,3,Uptown Medical,frankwalker@hospitalnet.com
+71,Jennifer,Garcia,Pediatrics,(256) 732-4328,24,Riverside Hospital,jennifer_garcia@medstaff.org
+72,Donna,Long,Endocrinology,(274) 528-4487,7,Westside Clinic,donna.long33@docportal.net
+73,Nathan,Cox,Psychiatry,(387) 646-2782,32,Lakeside Clinic,nathan_cox@hospitalnet.com
+74,Emma,Garcia,Neurology,(447) 511-1081,34,Lakeside Clinic,emma.garcia44@hospitalnet.com
+75,Brittany,Gray,Internal Medicine,(741) 339-7675,3,East Campus Hospital,brittany.gray83@medstaff.org
+76,Anthony,Perry,Dermatology,(662) 907-1295,4,Uptown Medical,anthony_perry@docportal.net
+77,Alice,White,Urology,(216) 931-8423,17,Metro Health Center,alice.white52@clinicmail.org
+78,Sara,Henderson,Radiology,(977) 814-8474,6,Uptown Medical,sara_henderson19@clinicmail.org
+79,Andrew,Nelson,Radiology,(305) 501-1348,33,South Health Institute,andrewnelson@hospitalnet.com
+80,Anthony,White,Ophthalmology,(999) 428-5823,10,Riverside Hospital,anthony_white@clinicmail.org
+81,Lawrence,Bell,Orthopedics,(607) 855-2928,30,Riverside Hospital,lawrence.bell83@hospitalnet.com
+82,Benjamin,Ramirez,Internal Medicine,(433) 732-4610,21,Metro Health Center,benjamin_ramirez@hospitalnet.com
+83,Justin,Smith,Urology,(552) 617-2930,10,Metro Health Center,justinsmith56@medstaff.org
+84,Henry,Kelly,Surgery,(567) 757-3402,28,South Health Institute,henry.kelly71@clinicmail.org
+85,Joyce,Barnes,Neurology,(421) 215-8895,28,North Wing Hospital,joycebarnes@hospitalnet.com
+86,Alice,Baker,Urology,(968) 323-5127,13,South Health Institute,alice_baker@hospitalnet.com
+87,Jacqueline,Wright,Emergency Medicine,(241) 230-3690,31,East Campus Hospital,jacqueline.wright1@clinicmail.org
+88,Sarah,Davis,Neurology,(981) 596-9255,13,North Wing Hospital,sarah.davis@docportal.net
+89,Richard,Rodriguez,Gastroenterology,(740) 257-5575,6,South Health Institute,richardrodriguez@docportal.net
+90,Kyle,Evans,Surgery,(381) 844-9549,13,Metro Health Center,kyle_evans83@hospitalnet.com
+91,Dennis,Lewis,Emergency Medicine,(486) 476-1275,32,Lakeside Clinic,dennis_lewis77@clinicmail.org
+92,Joseph,Reed,Urology,(343) 943-7606,27,Westside Clinic,josephreed18@medstaff.org
+93,Keith,Barnes,Ophthalmology,(685) 593-1781,11,Metro Health Center,keithbarnes@docportal.net
+94,Aaron,Ward,Emergency Medicine,(746) 469-2100,13,East Campus Hospital,aaron.ward@medstaff.org
+95,Samuel,Rivera,Internal Medicine,(375) 407-6648,26,North Wing Hospital,samuel_rivera@clinicmail.org
+96,Jason,Perez,Emergency Medicine,(304) 280-3676,1,Riverside Hospital,jason.perez29@hospitalnet.com
+97,Dorothy,Morgan,Endocrinology,(759) 787-6651,25,North Wing Hospital,dorothy.morgan28@medstaff.org
+98,Helen,King,Radiology,(250) 943-3763,21,Downtown Medical Center,helen.king51@medstaff.org
+99,Nathan,Scott,Oncology,(254) 442-8401,14,South Health Institute,nathan.scott51@medstaff.org
+100,Harold,Cooper,Emergency Medicine,(725) 374-4058,5,Downtown Medical Center,harold.cooper@clinicmail.org
